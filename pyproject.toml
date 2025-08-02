@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "py_watermark"
+version = "0.1.0"
+description = "基于小波变换的图像暗水印库，支持uint32数字嵌入与提取"
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+dependencies = [
+    "opencv-python>=4.8.0",
+    "pywavelets>=1.4.1",
+    "reedsolo>=1.7.0",
+    "numpy>=1.24.0"
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=7.0",
+  "sphinx>=5.0",
+]

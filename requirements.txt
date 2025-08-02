@@ -1,0 +1,4 @@
+opencv-python>=4.8.0
+pywavelets>=1.4.1
+reedsolo>=1.7.0
+numpy>=1.24.0
